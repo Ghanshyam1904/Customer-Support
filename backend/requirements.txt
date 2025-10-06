@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+langchain
+sentence-transformers
+faiss-cpu
+python-multipart
+streamlit
+requests
+pydantic
+python-dotenv
+openai
+chromadb
+transformers
+huggingface-hub
+torch
+langchain-community
